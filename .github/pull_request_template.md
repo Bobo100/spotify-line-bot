@@ -1,19 +1,19 @@
-## 摘要
-<!-- 這個 PR 做了什麼、為什麼要做，2～4 點 -->
+## Summary
+<!-- What this PR does and why, 2–4 points -->
 -
 
-## 改動內容
-<!-- 主要改了哪些檔案或行為 -->
+## Changes
+<!-- Main files or behavior changed -->
 -
 
-## 影響與注意事項
-<!-- Breaking change、新的環境變數、使用者要重新登入、部署步驟等；沒有就寫「無」 -->
-- 無
+## Impact & notes
+<!-- Breaking changes, new env vars, users must log in again, deploy steps, etc. Write "None" if none -->
+- None
 
-## 測試
+## Testing
 - [ ] `npx tsc --noEmit`
 - [ ]
 
 ## Plan
-<!-- 這個 PR 完成的 `<initiative>/W-NN`；沒有 plan 就寫「無」 -->
-- 無
+<!-- The `<initiative>/W-NN` items this PR completes; write "None" if there is no plan -->
+- None
